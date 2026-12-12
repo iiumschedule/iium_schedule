@@ -6,7 +6,7 @@ class MyBottomSheet extends StatelessWidget {
   final String title;
   final List<Widget> content;
 
-  // TODO: Maybe no need to this widget seperately
+  // TODO: Maybe no need to this widget separately
 
   @override
   Widget build(BuildContext context) {
